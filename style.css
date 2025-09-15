@@ -1,0 +1,48 @@
+img {
+    width: 200px;
+    height: 300px;
+    padding: 00px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.card {
+    height: 400px;
+    width: 200px;
+    margin: 70px;
+    margin-top: 100px;
+    justify-content: end;
+    box-shadow: 10px 20px 56px rgb(54, 43, 43);
+    background-color: lightskyblue;
+}
+
+/* .img 1{
+            height: 300px;
+        } */
+.carousel-item>img {
+    width: 200px;
+    height: 530px;
+    border: 1px solid;
+    border-radius: 60px;
+
+}
+
+.nav-link.active {
+    color: brown !important;
+}
+
+body {
+    background-color: silver;
+}
+tr>td>img{
+    width: 90px;
+    height: 100px;
+    border-radius: 50%;
+}
+.table{
+    color: rgb(216, 206, 115);
+    border: 2px solid;
+
+}
